@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/approval-flow-designer/static/css/main.ba3dcb6c.css",
+    "main.js": "/approval-flow-designer/static/js/main.5e3f06e6.js",
+    "static/js/453.ff1f72ff.chunk.js": "/approval-flow-designer/static/js/453.ff1f72ff.chunk.js",
+    "index.html": "/approval-flow-designer/index.html",
+    "main.ba3dcb6c.css.map": "/approval-flow-designer/static/css/main.ba3dcb6c.css.map",
+    "main.5e3f06e6.js.map": "/approval-flow-designer/static/js/main.5e3f06e6.js.map",
+    "453.ff1f72ff.chunk.js.map": "/approval-flow-designer/static/js/453.ff1f72ff.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ba3dcb6c.css",
+    "static/js/main.5e3f06e6.js"
+  ]
+}
